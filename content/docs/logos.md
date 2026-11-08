@@ -50,24 +50,25 @@ blocks:
       - src: https://res.cloudinary.com/uncinq/image/upload/v1782295060/logo-black_e1lfvo.svg
       - src: https://res.cloudinary.com/uncinq/image/upload/v1782295060/logo-black_e1lfvo.svg
   - type: logos
-    layout: carousel
     background: false
-    carousel:
-      params:
-        arrows: true
-        autoplay: true
-        interval: 2000
-        pagination: false
-        perMove: 1
-        perPage: 8
-        type: loop
-      responsive:
-        - breakpoints: 640
-          params:
-            perPage: 3
-        - breakpoints: 768
-          params:
-            perPage: 4
+    ui:
+      layout: carousel
+      carousel:
+        params:
+          arrows: true
+          autoplay: true
+          interval: 2000
+          pagination: false
+          perMove: 1
+          perPage: 8
+          type: loop
+        responsive:
+          - breakpoints: 640
+            params:
+              perPage: 3
+          - breakpoints: 768
+            params:
+              perPage: 4
     heading:
       title: Carousel (8 columns)
       text: Nam eleifend nisl tellus, porta lacinia

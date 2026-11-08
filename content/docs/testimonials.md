@@ -98,28 +98,28 @@ blocks:
       text: Vestibulum ex metus, rhoncus non diam vitae, euismod posuere mi. Blandit dapibus erat.
     ui:
       layout: carousel
-    carousel:
-      params:
-        type: loop
-        focus: center
-        perPage: 5
-        arrows: false
-        autoplay: true
-        gap: 1.5rem
-        padding: 3rem
-      responsive:
-        - breakpoints: 640
-          params:
-            perPage: 1
-        - breakpoints: 1024
-          params:
-            perPage: 2
-        - breakpoints: 1280
-          params:
-            perPage: 3
-        - breakpoints: 1440
-          params:
-            perPage: 4
+      carousel:
+        params:
+          type: loop
+          focus: center
+          perPage: 5
+          arrows: false
+          autoplay: true
+          gap: 1.5rem
+          padding: 3rem
+        responsive:
+          - breakpoints: 640
+            params:
+              perPage: 1
+          - breakpoints: 1024
+            params:
+              perPage: 2
+          - breakpoints: 1280
+            params:
+              perPage: 3
+          - breakpoints: 1440
+            params:
+              perPage: 4
     items:
       - quote: Nullam pretium eleifend lectus, at semper nulla egestas a. Praesent condimentum nibh erat, eget interdum nisi auctor eget. Vestibulum ex metus, rhoncus non diam vitae, euismod posuere mi.
         author:

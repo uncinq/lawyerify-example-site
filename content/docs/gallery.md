@@ -165,22 +165,22 @@ blocks:
       theme: light
       layout: carousel
       ratio: 1
-    carousel:
-      params:
-        perPage: 4
-        arrows: false
-        autoplay: true
-        gap: 30px
-      responsive:
-        - breakpoints: 640
-          params:
-            perPage: 1
-        - breakpoints: 1024
-          params:
-            perPage: 2
-        - breakpoints: 1280
-          params:
-            perPage: 3
+      carousel:
+        params:
+          perPage: 4
+          arrows: false
+          autoplay: true
+          gap: 30px
+        responsive:
+          - breakpoints: 640
+            params:
+              perPage: 1
+          - breakpoints: 1024
+            params:
+              perPage: 2
+          - breakpoints: 1280
+            params:
+              perPage: 3
     heading:
       surtitle: Ratio 1, Layout carousel, Theme light
       title: Lorem ipsum dolor sit amet.
@@ -222,19 +222,19 @@ blocks:
       layout: carousel
       grid: full
       ratio: .5
-    carousel:
-      params:
-        perPage: 6
-        arrows: false
-        autoplay: true
-        gap: 30px
-      responsive:
-        - breakpoints: 640
-          params:
-            perPage: 2
-        - breakpoints: 1024
-          params:
-            perPage: 3
+      carousel:
+        params:
+          perPage: 6
+          arrows: false
+          autoplay: true
+          gap: 30px
+        responsive:
+          - breakpoints: 640
+            params:
+              perPage: 2
+          - breakpoints: 1024
+            params:
+              perPage: 3
     heading:
       surtitle: Ratio .5, Layout carousel, Grid small, Offset center
       title: Lorem ipsum dolor sit amet.

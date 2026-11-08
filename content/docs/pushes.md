@@ -2,8 +2,6 @@
 isPage: true
 draft: false
 title: Pushes
-aliases: 
-  - /blocks/push
 description: Add some cards push with image and button in column or carousel.
 icon: captions
 hero:
@@ -203,19 +201,19 @@ blocks:
       text: Nam eleifend nisl tellus, porta lacinia
     ui:
       layout: carousel
-    carousel:
-      params:
-        autoplay: true
-        gap: 3rem
-        arrow: true
-        pagination: true
-        perPage: 2
-      responsive:
-        - breakpoints: 640
-          params:
-            arrows: false
-            gap: 0
-            perPage: 1
+      carousel:
+        params:
+          autoplay: true
+          gap: 3rem
+          arrows: true
+          pagination: true
+          perPage: 2
+        responsive:
+          - breakpoints: 640
+            params:
+              arrows: false
+              gap: 0
+              perPage: 1
     items:
       - cta:
           blank: false
@@ -253,16 +251,16 @@ blocks:
       text: Nam eleifend nisl tellus, porta lacinia
     ui:
       layout: carousel
-    carousel:
-      params:
-        arrow: true
-        pagination: true
-      responsive:
-        - breakpoints: 640
-          params:
-            arrows: false
-            gap: 0
-            perPage: 1
+      carousel:
+        params:
+          arrows: true
+          pagination: true
+        responsive:
+          - breakpoints: 640
+            params:
+              arrows: false
+              gap: 0
+              perPage: 1
     items:
       - cta:
           blank: false
@@ -303,16 +301,16 @@ blocks:
       grid: medium
       offset: center
       theme: light
-    carousel:
-      params:
-        arrow: true
-        pagination: true
-      responsive:
-        - breakpoints: 640
-          params:
-            arrows: false
-            gap: 0
-            perPage: 1
+      carousel:
+        params:
+          arrows: true
+          pagination: true
+        responsive:
+          - breakpoints: 640
+            params:
+              arrows: false
+              gap: 0
+              perPage: 1
     items:
       - cta:
           blank: false
