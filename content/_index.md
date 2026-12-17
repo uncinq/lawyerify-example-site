@@ -44,7 +44,8 @@ blocks:
   - type: selected-persons
     section: persons
     show_more: false
-    background: true
+    ui:
+      theme: light
     heading:
       title: Les associés du cabinet
     items:
@@ -54,7 +55,8 @@ blocks:
   - type: selected-places
     section: places
     show_more: false
-    background: true
+    ui:
+      theme: light
     heading:
       title: Deux cabinets à votre disposition
     items:
